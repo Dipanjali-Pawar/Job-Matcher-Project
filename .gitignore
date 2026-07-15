@@ -1,0 +1,16 @@
+# Frontend
+jobmatcher-frontend/node_modules/
+
+# Backend
+jobmatcher-backend/__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# Uploaded resumes
+jobmatcher-backend/uploads/
+
+# OS Files
+.DS_Store
+Thumbs.db
